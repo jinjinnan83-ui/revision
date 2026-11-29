@@ -6,6 +6,8 @@
 
 > 当前重点方向：使用 LAION-fMRI 复现少样本个体化视觉编码模型，并探索建立 personalized visual encoding model 所需的校准数据量。
 
+**已公开的复现代码**：[少数据个体化视觉编码（Gu et al., 2022）](papers/personalized-visual-encoding/README.md)
+
 ---
 
 ## 1. 项目目标
