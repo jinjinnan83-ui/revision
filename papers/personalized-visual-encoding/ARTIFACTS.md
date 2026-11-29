@@ -1,5 +1,7 @@
 # Inputs and run provenance
 
+**English** · [简体中文](ARTIFACTS.zh-CN.md)
+
 Paths below are relative to the paper project. Keep each run in a distinct directory and use the manifest and checkpoint hashes to verify provenance before combining files.
 
 | Location | Contents expected by the report scripts |

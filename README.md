@@ -1,5 +1,7 @@
 # Personalized visual encoding with small data
 
+**English** · [简体中文](README.zh-CN.md)
+
 This re:vision study replicates the small-data visual encoding framework of Gu, Jamison, Sabuncu, and Kuceyeski (2022). We test whether a linear ensemble of other participants' visual encoding models can approach the accuracy of a densely trained individual model using 300 target image–response presentations, and whether the ensemble preserves inter-individual differences.
 
 **Replication authors** Jinnan Jin and Zonglei Zhen
