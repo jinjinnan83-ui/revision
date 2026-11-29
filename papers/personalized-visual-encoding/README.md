@@ -9,7 +9,7 @@ This project tests whether a linear ensemble of source participants' visual enco
 | Original study | Gu, Jamison, Sabuncu, and Kuceyeski (2022), *Communications Biology*, 5, 1382 |
 | Sources | [Paper](https://doi.org/10.1038/s42003-022-04347-z) · [Original implementation](https://github.com/zijin-gu/linear-ensemble) |
 | Replication authors | Jinnan Jin and Zonglei Zhen |
-| Contact | [@jinjinnan83-ui](https://github.com/jinjinnan83-ui) |
+| Contact | [jinjinnan1@outlook.com](mailto:jinjinnan1@outlook.com) |
 | Status | Main analyses completed. This release contains the code used in the report and its run snapshots. |
 | Datasets | [Natural Scenes Dataset (NSD)](https://naturalscenesdataset.org/) and [LAION-fMRI](https://laion-fmri.hebartlab.com/data_access.html) |
 

@@ -9,7 +9,7 @@
 | 原始研究 | Gu、Jamison、Sabuncu 和 Kuceyeski（2022），*Communications Biology*，5，1382 |
 | 原始材料 | [论文](https://doi.org/10.1038/s42003-022-04347-z) · [原作者实现](https://github.com/zijin-gu/linear-ensemble) |
 | 复现作者 | Jinnan Jin、Zonglei Zhen |
-| 联系方式 | [@jinjinnan83-ui](https://github.com/jinjinnan83-ui) |
+| 联系方式 | [jinjinnan1@outlook.com](mailto:jinjinnan1@outlook.com) |
 | 项目状态 | 主要分析已完成。本仓库提供报告所用代码和运行快照。 |
 | 数据集 | [Natural Scenes Dataset（NSD）](https://naturalscenesdataset.org/) · [LAION-fMRI](https://laion-fmri.hebartlab.com/data_access.html) |
 
