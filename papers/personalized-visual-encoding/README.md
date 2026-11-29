@@ -1,5 +1,7 @@
 # Replication of personalized visual encoding with small data
 
+**English** · [简体中文](README.zh-CN.md)
+
 This project tests whether a linear ensemble of source participants' visual encoding models can approach a densely trained individual encoder with 300 target image–response presentations, and whether it preserves inter-individual differences.
 
 | Item | Details |
